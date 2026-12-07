@@ -1,0 +1,6 @@
+/mnt/data/fixed_repos/pilot-compiler/build/CMakeFiles/pilot_lib.dir
+/mnt/data/fixed_repos/pilot-compiler/build/CMakeFiles/pilotc.dir
+/mnt/data/fixed_repos/pilot-compiler/build/CMakeFiles/pilot_tests.dir
+/mnt/data/fixed_repos/pilot-compiler/build/CMakeFiles/test.dir
+/mnt/data/fixed_repos/pilot-compiler/build/CMakeFiles/edit_cache.dir
+/mnt/data/fixed_repos/pilot-compiler/build/CMakeFiles/rebuild_cache.dir

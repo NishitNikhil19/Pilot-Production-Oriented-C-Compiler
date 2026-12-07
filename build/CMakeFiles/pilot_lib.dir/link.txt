@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpilot_lib.a CMakeFiles/pilot_lib.dir/src/frontend/lexer.cpp.o CMakeFiles/pilot_lib.dir/src/frontend/parser.cpp.o CMakeFiles/pilot_lib.dir/src/semantic/analyzer.cpp.o CMakeFiles/pilot_lib.dir/src/opt/optimizer.cpp.o CMakeFiles/pilot_lib.dir/src/backend/llvm.cpp.o
+/usr/bin/ranlib libpilot_lib.a

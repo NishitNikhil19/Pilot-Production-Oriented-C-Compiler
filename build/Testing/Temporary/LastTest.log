@@ -1,0 +1,19 @@
+Start testing: Sep 22 21:14 UTC
+----------------------------------------------------------
+1/1 Testing: pilot_tests
+1/1 Test: pilot_tests
+Command: "/mnt/data/fixed_repos/pilot-compiler/build/pilot_tests"
+Directory: /mnt/data/fixed_repos/pilot-compiler/build
+"pilot_tests" start time: Sep 22 21:14 UTC
+Output:
+----------------------------------------------------------
+Pilot compiler evidence tests: PASS
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"pilot_tests" end time: Sep 22 21:14 UTC
+"pilot_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Sep 22 21:14 UTC

@@ -1,0 +1,5 @@
+Command: python3 bench/compile_bench.py 20
+Build: Release, C++20, GCC 14.2
+Workload: 5 example programs x 20 rounds = 100 compilations
+Observed: wall_seconds=0.2027, compilations_per_second=493.30
+Validation: ctest passed (1/1)

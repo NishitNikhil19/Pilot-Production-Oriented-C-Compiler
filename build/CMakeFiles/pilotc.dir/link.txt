@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/pilotc.dir/link.d CMakeFiles/pilotc.dir/src/driver/main.cpp.o -o pilotc  libpilot_lib.a

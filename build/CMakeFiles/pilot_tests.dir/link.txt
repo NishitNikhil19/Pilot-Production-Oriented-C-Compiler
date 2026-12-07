@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/pilot_tests.dir/link.d CMakeFiles/pilot_tests.dir/tests/test_compiler.cpp.o -o pilot_tests  libpilot_lib.a
