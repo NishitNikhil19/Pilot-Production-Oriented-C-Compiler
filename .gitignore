@@ -1,0 +1,12 @@
+build/
+*.ll
+*.out
+# Local build/test state
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
